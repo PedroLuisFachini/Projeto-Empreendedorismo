@@ -1,0 +1,179 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+  background: #f5f5f5;
+  font-size: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Header */
+header {
+  background: #0077b6;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 3rem;               /* destaque */
+  color: #ff6b6b;                /* cor vibrante */
+  text-shadow: 2px 2px #023e8a;  /* sombra leve */
+  opacity: 0;                     /* animação */
+  transform: translateY(20px);
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.3s;
+}
+
+/* Navegação */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #90e0ef;
+}
+
+/* Seções */
+section {
+  background: #fff;
+  margin: 1rem 0;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 1rem;
+  color: #0077b6;
+  font-size: 2rem;
+  border-left: 5px solid #ff6b6b; /* linha de destaque */
+  padding-left: 10px;
+  opacity: 0;                     /* animação */
+  transform: translateY(20px);
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.5s;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+blockquote {
+  background: #caf0f8;
+  padding: 1rem;
+  border-left: 5px solid #0077b6;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background: #023e8a;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Painel de acessibilidade */
+#acessibilidade {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #0077b6;
+  padding: 10px;
+  border-radius: 10px;
+  z-index: 999;
+  display: flex;
+  gap: 5px;
+}
+
+#acessibilidade button {
+  background: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+#acessibilidade button:focus {
+  outline: 3px solid #ffb703;
+}
+
+/* Modo alto contraste */
+.high-contrast {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.high-contrast header,
+.high-contrast footer,
+.high-contrast section {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+/* Links em alto contraste */
+.high-contrast a {
+  color: #ffff00 !important; /* amarelo vivo */
+  text-decoration: underline !important;
+}
+
+/* Títulos acessíveis no modo alto contraste */
+.high-contrast header h1 {
+  color: #ffdd00 !important; /* amarelo forte */
+  text-shadow: none !important;
+}
+
+.high-contrast section h2 {
+  color: #ffdd00 !important; /* amarelo forte */
+  border-left-color: #ffdd00 !important; /* linha de destaque também */
+}
+
+/* Blockquote no alto contraste */
+.high-contrast blockquote {
+  background: #111 !important;       /* fundo escuro */
+  color: #ffff00 !important;         /* texto amarelo para contraste */
+  border-left-color: #ffdd00 !important; /* borda amarela */
+}
+
+/* Animação fade-in dos títulos */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
